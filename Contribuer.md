@@ -13,7 +13,7 @@ git clone https://github.com/axdevmin/Navis.wiki.git
 
 ## Développement
 
-Voir la page [Install](Install) pour les instructions de configuration en développement.
+Voir la page [Installation](Installation) pour les instructions de configuration en développement.
 
 ```bash
 npm install

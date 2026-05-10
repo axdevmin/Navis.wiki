@@ -2,7 +2,7 @@ L'application est séparée en deux sections : une pour le Maître du Jeu (MJ) e
 
 ## Maître du Jeu
 
-Le MJ et les joueurs doivent être sur le même réseau local (généralement un réseau Wi-Fi). Le MJ démarre le serveur (voir [Install](Install)), navigue vers `your-ip:3000/mj` dans un navigateur, puis entre un mot de passe s'il est configuré. Il uploadera une image de carte, la partagera avec les joueurs et utilisera les outils pour révéler les zones.
+Le MJ et les joueurs doivent être sur le même réseau local (généralement un réseau Wi-Fi). Le MJ démarre le serveur (voir [Installation](Installation)), navigue vers `your-ip:3000/mj` dans un navigateur, puis entre un mot de passe s'il est configuré. Il uploadera une image de carte, la partagera avec les joueurs et utilisera les outils pour révéler les zones.
 
 Les joueurs naviguent vers `your-ip:3000` sur leurs propres appareils (ordinateur, tablette, téléphone). Les informations de connexion sont affichées dans le terminal pour commodité.
 
@@ -12,7 +12,7 @@ Le bouton "Marquer" affiche un cercle pendant un certain temps pour indiquer un 
 
 Pour changer de carte, cliquez sur "Médiathèque", sélectionnez une carte déjà uploadée et cliquez sur "Charger". L'indicateur "LIVE" en bas à droite indique si la carte affichée par le MJ est partagée avec les joueurs. Le bouton "Arrêter le partage" vide l'écran des joueurs pour préparer une nouvelle carte.
 
-Vous pouvez ajouter un [token](Tokens) avec l'outil Token. Cliquez n'importe où sur la carte pour le placer. Faites un clic droit sur un token pour ouvrir le menu contextuel : vous pouvez modifier son label, sa couleur, sa taille, le verrouiller, le rendre visible par les joueurs, ou lier une note.
+Vous pouvez ajouter un [jeton](Jetons) avec l'outil Jeton. Cliquez n'importe où sur la carte pour le placer. Faites un clic droit sur un jeton pour ouvrir le menu contextuel : vous pouvez modifier son label, sa couleur, sa taille, le verrouiller, le rendre visible par les joueurs, ou lier une note.
 
 ### Raccourcis
 
@@ -22,7 +22,7 @@ Vous pouvez ajouter un [token](Tokens) avec l'outil Token. Cliquez n'importe où
 | `2` | Outil zone |
 | `3` | Outil pinceau |
 | `4` | Outil marquer |
-| `5` | Outil token |
+| `5` | Outil jeton |
 | `Maj` | Basculer cacher/révéler |
 | `CMD/Ctrl + S` | Envoyer la carte aux joueurs |
 | `Alt` (maintenir) | utiliser l'outil déplacement temporairement, retour au mode précédent après relâchement |

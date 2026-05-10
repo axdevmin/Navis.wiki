@@ -1,31 +1,31 @@
-## [Home](Home)
+## [Accueil](Home)
 
 ## Installation & Configuration
 
-### [Install](Install)
+### [Installation](Installation)
 
-### [Hosting](Hosting)
+### [Hébergement](Hebergement)
 
 ## Utilisation
 
-### [Getting Started](Getting-Started)
+### [Démarrage](Demarrage)
 
-### [Tokens](Tokens)
+### [Jetons](Jetons)
 
-### [Grid](Grid)
+### [Grille](Grille)
 
 ### [Notes](Notes)
 
-### [Dice Macros](Dice-Macros)
+### [Macros de dés](Macros-des)
 
 ## Fonctionnalités Navis
 
-### [Animated Maps](Animated-Maps)
+### [Maps animées](Maps-animees)
 
-### [Weather System](Weather-System)
+### [Météo](Meteo)
 
-### [Animated Fog of War](Animated-Fog)
+### [Brouillard animé](Brouillard-anime)
 
 ## Autres
 
-### [Contributing](Contributing)
+### [Contribuer](Contribuer)
