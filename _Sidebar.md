@@ -26,6 +26,3 @@
 
 ### [Brouillard animé](Brouillard-anime)
 
-## Autres
-
-### [Contribuer](Contribuer)
